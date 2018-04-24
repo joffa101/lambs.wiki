@@ -2,6 +2,7 @@
 ## Data
 * [AFLdata](https://github.com/anoafl/afldata)
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
+* [@anoafl](https://twitter.com/anoafl)
 
 # R
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
