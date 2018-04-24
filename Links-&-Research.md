@@ -6,6 +6,8 @@
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
 * [@anoafl](https://twitter.com/anoafl)
 * [Web scraping Fantasy Football Statistics using R and Oracle](https://oraclecrud.wordpress.com/2015/04/25/web-scraping-fantasy-football-statistics-using-r-and-oracle/)
+* [Processing AFL Data](https://rpubs.com/gswebstr/afl_data)
+* [AFL Player Rating](https://hashtagfooty.com.au/afl-player-ratings)
 
 # R
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
@@ -19,3 +21,5 @@
 * [A machine learning framework for sport result prediction](https://ac.els-cdn.com/S2210832717301485/1-s2.0-S2210832717301485-main.pdf?_tid=71590084-c9f6-4ca0-ac0d-28f87f7fa61b&acdnat=1524531300_b4a912360a298f3ae4bd6b062891278c)
 * [Football Match Prediction using Deep Learning](http://publications.lib.chalmers.se/records/fulltext/250411/250411.pdf)
 * [Predicting Who Will Win the World Cup with Wolfram Language](http://blog.wolfram.com/2014/06/20/predicting-who-will-win-the-world-cup-with-wolfram-language/)
+* [What AFL stadiums pull the biggest crowds?](https://thedatagame.com.au/2015/11/10/what-afl-stadiums-pull-the-biggest-crowds/)
+* [Predicting Outcomes in Australian Rules Football](http://researchbank.rmit.edu.au/eserv/rmit:160744/Ryall.pdf)
