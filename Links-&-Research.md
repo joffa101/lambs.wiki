@@ -8,6 +8,7 @@
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
 * [Git with RStudio](http://happygitwithr.com/)
 * [RStudio with Github](https://www.r-bloggers.com/rstudio-and-github/)
+* [Interesting Resources](https://github.com/jimmyday12/Resources_and_Bookmarks/blob/master/1_Useful_resources.md)
 
 ## Sport Prediction Links
 * [Perfect way to build a Predictive Model in less than 10 minutes](https://www.analyticsvidhya.com/blog/2015/09/perfect-build-predictive-model-10-minutes/)
