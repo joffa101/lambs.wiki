@@ -4,6 +4,7 @@
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
 
 # R
+* [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
 
 ## Sport Prediction Links
 * [Perfect way to build a Predictive Model in less than 10 minutes](https://www.analyticsvidhya.com/blog/2015/09/perfect-build-predictive-model-10-minutes/)
