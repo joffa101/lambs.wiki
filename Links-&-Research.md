@@ -1,6 +1,8 @@
 
 ## Data
 * [AFLdata](https://github.com/anoafl/afldata)
+* [Scraping Data from the Web](https://anoafl.wordpress.com/2017/06/20/scraping-data-from-the-web/)
+* [Building a free team rating system for AFL](https://anoafl.wordpress.com/2017/03/20/building-a-free-team-rating-system-for-afl/)
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
 * [@anoafl](https://twitter.com/anoafl)
 
