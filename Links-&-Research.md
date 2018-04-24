@@ -6,3 +6,6 @@
 
 ## Sport Prediction Links
 [Perfect way to build a Predictive Model in less than 10 minutes](https://www.analyticsvidhya.com/blog/2015/09/perfect-build-predictive-model-10-minutes/)
+[8 Fun Machine Learning Projects for Beginners](https://elitedatascience.com/machine-learning-projects-for-beginners)
+[A machine learning framework for sport result prediction](https://ac.els-cdn.com/S2210832717301485/1-s2.0-S2210832717301485-main.pdf?_tid=71590084-c9f6-4ca0-ac0d-28f87f7fa61b&acdnat=1524531300_b4a912360a298f3ae4bd6b062891278c)
+[Football Match Prediction using Deep Learning](http://publications.lib.chalmers.se/records/fulltext/250411/250411.pdf)
