@@ -5,6 +5,7 @@
 * [Building a free team rating system for AFL](https://anoafl.wordpress.com/2017/03/20/building-a-free-team-rating-system-for-afl/)
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
 * [@anoafl](https://twitter.com/anoafl)
+* [Web scraping Fantasy Football Statistics using R and Oracle](https://oraclecrud.wordpress.com/2015/04/25/web-scraping-fantasy-football-statistics-using-r-and-oracle/)
 
 # R
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
