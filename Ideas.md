@@ -4,3 +4,4 @@
 **How?**: 
 * Does the average number tweets for a team increase?
 * Can I get sentiment out of twitter
+* Apply Van Tharp ‘what type of market’ to squiggle
