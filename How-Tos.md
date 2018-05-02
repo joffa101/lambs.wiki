@@ -1,0 +1,1 @@
+* [Set up RStudio on Azure](https://blog.jumpingrivers.com/posts/2017/rstudio_azure_cloud_1/)
