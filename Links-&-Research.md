@@ -16,6 +16,7 @@
 * [RStudio with Github](https://www.r-bloggers.com/rstudio-and-github/)
 * [Interesting Resources](https://github.com/jimmyday12/Resources_and_Bookmarks/blob/master/1_Useful_resources.md)
 * [I don't want better goal kicking accuracy in the AFL](https://www.dsexplorer.org/2018/05/07/i-dont-want-better-goal-kicking-accuracy-in-the-afl/)
+* [Prime Hints For Running A Data Project In R](https://kkulma.github.io/2018-03-18-Prime-Hints-for-Running-a-data-project-in-R/)
 
 ## Sport Prediction Links
 * [Perfect way to build a Predictive Model in less than 10 minutes](https://www.analyticsvidhya.com/blog/2015/09/perfect-build-predictive-model-10-minutes/)
