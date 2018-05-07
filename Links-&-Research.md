@@ -24,3 +24,4 @@
 * [Predicting Who Will Win the World Cup with Wolfram Language](http://blog.wolfram.com/2014/06/20/predicting-who-will-win-the-world-cup-with-wolfram-language/)
 * [What AFL stadiums pull the biggest crowds?](https://thedatagame.com.au/2015/11/10/what-afl-stadiums-pull-the-biggest-crowds/)
 * [Predicting Outcomes in Australian Rules Football](http://researchbank.rmit.edu.au/eserv/rmit:160744/Ryall.pdf)
+* [I don't want better goal kicking accuracy in the AFL](https://www.dsexplorer.org/2018/05/07/i-dont-want-better-goal-kicking-accuracy-in-the-afl/)
