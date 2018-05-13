@@ -4,6 +4,7 @@
 * [Scraping Data from the Web](https://anoafl.wordpress.com/2017/06/20/scraping-data-from-the-web/)
 * [Building a free team rating system for AFL](https://anoafl.wordpress.com/2017/03/20/building-a-free-team-rating-system-for-afl/)
 * [fitzRoy](https://github.com/jimmyday12/fitzRoy)
+* [fitzRoy - Reference](https://jimmyday12.github.io/fitzRoy/index.html)
 * [@anoafl](https://twitter.com/anoafl)
 * [Web scraping Fantasy Football Statistics using R and Oracle](https://oraclecrud.wordpress.com/2015/04/25/web-scraping-fantasy-football-statistics-using-r-and-oracle/)
 * [Processing AFL Data](https://rpubs.com/gswebstr/afl_data)
