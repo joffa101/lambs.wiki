@@ -8,6 +8,7 @@
 * [Make Your Own AFL Graph](https://analysisofafl.netlify.com/fitzroy/2018-05-04-make-your-own-afl-graphs/)
 * [@anoafl](https://twitter.com/anoafl)
 * [Web scraping Fantasy Football Statistics using R and Oracle](https://oraclecrud.wordpress.com/2015/04/25/web-scraping-fantasy-football-statistics-using-r-and-oracle/)
+* [AFL Free Kicks](https://twitter.com/anoafl/status/992235792121516032)
 * [Processing AFL Data](https://rpubs.com/gswebstr/afl_data)
 * [AFL Player Rating](https://hashtagfooty.com.au/afl-player-ratings)
 * [Historical AFL Results and Odds Data](http://www.aussportsbetting.com/data/historical-afl-results-and-odds-data/)
