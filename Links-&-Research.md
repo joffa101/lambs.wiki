@@ -12,6 +12,7 @@
 * [Processing AFL Data](https://rpubs.com/gswebstr/afl_data)
 * [AFL Player Rating](https://hashtagfooty.com.au/afl-player-ratings)
 * [Historical AFL Results and Odds Data](http://www.aussportsbetting.com/data/historical-afl-results-and-odds-data/)
+* [Great Guide to R, fitzRoy, grouping](https://analysisofafl.netlify.com/makemeauser/2018-05-20-data-viz-and-manipulation-p2/)
 
 # R
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
