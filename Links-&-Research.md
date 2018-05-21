@@ -15,7 +15,7 @@
 * [Great Guide to R, fitzRoy, grouping](https://analysisofafl.netlify.com/makemeauser/2018-05-20-data-viz-and-manipulation-p2/)
 
 # R
-* [R for Data Science Book, Garrett Grolemund Hadley Wickham] (http://r4ds.had.co.nz/index.html)
+* [R for Data Science Book Garrett Grolemund Hadley Wickham](http://r4ds.had.co.nz/index.html)
 * [Beginner's guide to R](https://www.computerworld.com/article/2497143/business-intelligence/business-intelligence-beginner-s-guide-to-r-introduction.html)
 * [Git with RStudio](http://happygitwithr.com/)
 * [RStudio with Github](https://www.r-bloggers.com/rstudio-and-github/)
