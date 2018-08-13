@@ -14,6 +14,7 @@
 * [AFL Player Rating](https://hashtagfooty.com.au/afl-player-ratings)
 * [Historical AFL Results and Odds Data](http://www.aussportsbetting.com/data/historical-afl-results-and-odds-data/)
 * [Great Guide to R, fitzRoy, grouping](https://analysisofafl.netlify.com/makemeauser/2018-05-20-data-viz-and-manipulation-p2/)
+* [Brownlow Medal](http://gswebstr.blot.im/brownlow-medal-votes-post-3)
 
 # R
 * [R for Data Science Book Garrett Grolemund Hadley Wickham](http://r4ds.had.co.nz/index.html)
@@ -33,4 +34,5 @@
 * [Predicting Who Will Win the World Cup with Wolfram Language](http://blog.wolfram.com/2014/06/20/predicting-who-will-win-the-world-cup-with-wolfram-language/)
 * [What AFL stadiums pull the biggest crowds?](https://thedatagame.com.au/2015/11/10/what-afl-stadiums-pull-the-biggest-crowds/)
 * [Predicting Outcomes in Australian Rules Football](http://researchbank.rmit.edu.au/eserv/rmit:160744/Ryall.pdf)
+
 
