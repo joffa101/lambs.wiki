@@ -35,4 +35,6 @@
 * [What AFL stadiums pull the biggest crowds?](https://thedatagame.com.au/2015/11/10/what-afl-stadiums-pull-the-biggest-crowds/)
 * [Predicting Outcomes in Australian Rules Football](http://researchbank.rmit.edu.au/eserv/rmit:160744/Ryall.pdf)
 
-
+## Machine Learning
+* [Predictive modeling and machine learning in R with the caret package](https://www.zevross.com/blog/2017/09/19/predictive-modeling-and-machine-learning-in-r-with-the-caret-package/)
+*[Practical guide to implement machine learning with CARET package in R](https://www.analyticsvidhya.com/blog/2016/12/practical-guide-to-implement-machine-learning-with-caret-package-in-r-with-practice-problem/)
