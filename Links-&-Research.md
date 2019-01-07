@@ -25,6 +25,7 @@
 * [I don't want better goal kicking accuracy in the AFL](https://www.dsexplorer.org/2018/05/07/i-dont-want-better-goal-kicking-accuracy-in-the-afl/)
 * [Prime Hints For Running A Data Project In R](https://kkulma.github.io/2018-03-18-Prime-Hints-for-Running-a-data-project-in-R/)
 * [Building a Radar Plot: from the ground up in ggplot2](https://github.com/FCrSTATS/Visualisations/blob/master/2.BuildingARadar.md)
+* [Footy Tipping with Machine Learning: Adding Player Data](https://towardsdatascience.com/footy-tipping-with-machine-learning-adding-player-data-9ccdab56a4c5)
 
 ## Sport Prediction Links
 * [Perfect way to build a Predictive Model in less than 10 minutes](https://www.analyticsvidhya.com/blog/2015/09/perfect-build-predictive-model-10-minutes/)
